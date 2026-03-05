@@ -2,7 +2,8 @@ baseURL = "https://nuk3secblogs.vercel.app"
 languageCode = "ko"
 title = "HOME | Nuk3"
 theme = "PaperMod"
-paginate = 5
+[pagination]
+  pagerSize = 5
 
 [params]
   homeInfoParams = {Title = "WELCOME! It's Nuk3"}
